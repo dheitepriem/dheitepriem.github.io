@@ -1,13 +1,13 @@
 +++
 title = "About"
 description = "About me"
-date = "2025-06-24"
-aliases = ["about-us"]
+date = "2026-10-24"
+aliases = ["about-me"]
 author = "Daniel Heitepriem"
 +++
 
 More than 11 years of experience in system administration, DevOps- and cloud engineering.
-Specialization in building scalable, highly available cloud infrastructures with AWS, Kubernetes and Terraform.
+Specialization in building scalable, highly available cloud infrastructures with AWS, Kubernetes and Terraform. Additionally porting existing infrastructure to AWS CDK in combination with moving Java applications from on-prem to AWS Fargate serverless setups is part of my skillset.
 In addition, many years of in-depth expertise in the airline business and the 24/7 operation of low-latency, highly available systems for the tourism industry.
 
 - Extensive cloud expertise - Deep hands-on experience with AWS and
